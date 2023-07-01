@@ -17,7 +17,7 @@ Additional information, and other technical details on this project, maybe found
 
 ***
 
-We value our customers, users of our designs and STEM Communities, all over the World . Should you have any other questions, or feedback to share to others, please feel free to:
+We value our Customers, Users of our designs and STEM Communities, all over the World . Should you have any other questions, or feedback to share to others, please feel free to:
 
 * Visit the related [Project](https://github.com/DitroniX?tab=repositories) *plus the related* **Discussions** and **Wiki** Pages.  See tab in each separate repository.
 * **Project Community Information** can be found at https://www.hackster.io/DitroniX
