@@ -2,7 +2,7 @@ The below, is a list of IPEC variables which can be published to Domoticz.
 
 Simply change an index number > 0, and it will automatically publish to that index.  You could add a different index to all variables, if you really wished.
 
-This information relates to [Firmware-Configuration-and-Flashing](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki/Firmware-Configuration-and-Flashing)
+This information relates to [Firmware-Configuration-and-Flashing](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/wiki/Firmware-Configuration-and-Flashing)
 
 **Domoticz Hardware Device Indexes**
 
