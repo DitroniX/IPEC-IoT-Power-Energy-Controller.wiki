@@ -1,6 +1,6 @@
 The below, is a list of variables, any of which can be easily published via MQTT - either singly, or batched.
 
-This information also relates to [Firmware-Configuration-and-Flashing](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki/Firmware-Configuration-and-Flashing)
+This information also relates to [Firmware-Configuration-and-Flashing](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/wiki/Firmware-Configuration-and-Flashing)
 
 **MQTT Hardware Device Variables**
 
