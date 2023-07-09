@@ -12,7 +12,6 @@ The below, is a list of the available information which is provided from the IPE
 	* LineCurrentCT1
 	* LineCurrentCT2 
 	* LineCurrentCT3 
-	* LineCurrentCT4 
 	* LineCurrentTotal
 * **Calculated Power in Watts (Line Voltage * Line Current)**
 	* CalculatedPowerCT1 	
