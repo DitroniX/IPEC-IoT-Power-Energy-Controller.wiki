@@ -1,9 +1,5 @@
 Welcome to the IPEC-IoT-Power-Energy-Controller wiki!
 
-New Board for July 2023
-
-
-
 **IPEC Overview**
 ![IPEC](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/blob/main/Datasheets%20and%20Information/IPEC%20Power%20Energy%20Monitor%20Board%20Overview.jpg)
 
