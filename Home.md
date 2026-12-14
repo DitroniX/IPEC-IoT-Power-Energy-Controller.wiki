@@ -1,3 +1,5 @@
+[Read the project updates](Updates).
+
 Welcome to the IPEC-IoT-Power-Energy-Controller wiki!
 
 **IPEC Overview**
