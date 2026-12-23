@@ -1,10 +1,26 @@
-Welcome to the IPEC-IoT-Power-Energy-Controller wiki!
+# IPEC Power and Energy Controller
+
+<!-- ditronix-project-overview -->
+IPEC is the original power-energy monitoring and controller project, combining multi-phase measurement with control and expansion outputs.
+<!-- /ditronix-project-overview -->
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Code docs](https://docs.ditronix.net/code/IPEC-IoT-Power-Energy-Controller/) · [GitHub Wiki](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/wiki/Updates) · [Discussions](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/discussions)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Generation | Superseded project; newer energy monitors are linked below. |
+| Monitoring | Three-phase or multiple single-phase measurement arrangements. |
+| Control | DAC, PWM, MPPT-related and I²C expansion options. |
+| Controller | ESP32-based board configurations. |
+| Resources | Original firmware, setup guidance and hardware references. |
+<!-- /ditronix-project-at-a-glance -->
 
 ### NOTE: This version has now been superseded by:
 
