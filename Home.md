@@ -1,11 +1,9 @@
-[Read the project updates](Updates).
-
 Welcome to the IPEC-IoT-Power-Energy-Controller wiki!
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Code docs](https://docs.ditronix.net/code/IPEC-IoT-Power-Energy-Controller/) · [GitHub Wiki](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/wiki) · [Discussions](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/discussions)
+[Code docs](https://docs.ditronix.net/code/IPEC-IoT-Power-Energy-Controller/) · [GitHub Wiki](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/wiki/Updates) · [Discussions](https://github.com/DitroniX/IPEC-IoT-Power-Energy-Controller/discussions)
 <!-- /ditronix-guide-links -->
 
 ### NOTE: This version has now been superseded by:
